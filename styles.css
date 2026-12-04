@@ -54,7 +54,10 @@ html {
 
 body {
   font-family: var(--font-sans);
-  background-color: var(--bg-canvas);
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(156, 50, 13, 0.12), transparent 55%),
+    radial-gradient(ellipse at 100% 48%, rgba(235, 94, 40, 0.035), transparent 40%),
+    var(--bg-canvas);
   color: var(--text-primary);
   line-height: 1.6;
   overflow-x: clip;
@@ -377,7 +380,7 @@ ul {
   border-bottom-left-radius: clamp(24px, 4vw, 48px);
   border-bottom-right-radius: clamp(24px, 4vw, 48px);
   background:
-    radial-gradient(95% 95% at 42% 8%, #ff7033 0%, #cf4312 34%, #6a1d08 64%, #180c09 88%, #0d0c0e 100%);
+    radial-gradient(95% 95% at 42% 8%, var(--accent-bright) 0%, var(--accent) 34%, var(--accent-deep) 64%, #180c09 88%, var(--bg-canvas) 100%);
   box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
 }
 
@@ -850,7 +853,7 @@ section[id] {
   position: relative;
   aspect-ratio: 4 / 3.35;
   overflow: hidden;
-  background: #e5e2dd;
+  background: var(--bg-surface-elevated);
 }
 
 .project-art {
@@ -1115,7 +1118,7 @@ section[id] {
 .site-footer {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(180deg, #0b0b0d 0%, #0e0e11 100%);
+  background: linear-gradient(180deg, var(--bg-canvas) 0%, var(--bg-surface) 100%);
   border-top: 1px solid var(--border-subtle);
   padding-top: clamp(3.25rem, 6vw, 4.75rem);
   padding-bottom: 2rem;
@@ -1320,7 +1323,7 @@ section[id] {
   width: min(560px, 100%);
   border-radius: var(--radius-lg);
   padding: clamp(1.65rem, 4vw, 2.5rem);
-  background: linear-gradient(180deg, #17171b 0%, #101013 100%);
+  background: linear-gradient(180deg, var(--bg-surface-elevated) 0%, var(--bg-surface) 100%);
   border: 1px solid var(--border-strong);
   box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08);
   animation: modalEnter 0.3s var(--ease-luxury);
